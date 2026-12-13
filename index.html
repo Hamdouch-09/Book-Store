@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="دار الأفق للكتب - مكتبة عربية للكتب والروايات"
+    />
+    <link rel="icon" type="image/png" href="./assets/images/favicon.webp" />
+    <title>دار الأفق للكتب</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <!-- icons link -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a class="brand" href="#" aria-label="العودة إلى البداية">
+        <i class="fa-solid fa-book-open"></i>
+        <span>دار الأفق للكتب</span>
+      </a>
+      <div class="nav-links">
+        <a class="active" href="#home">الرئيسية</a>
+        <a href="#books">الكتب</a>
+        <a href="#categories">التصنيفات</a>
+        <a href="#contact">تواصل معنا</a>
+      </div>
+      <button class="cart-button" type="button" aria-label="سلة التسوق">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count">0</span>
+      </button>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow">عالمك القادم بين الصفحات</span>
+          <h1>اكتشف قصة تستحق أن تعيشها</h1>
+          <p>
+            مجموعة مختارة بعناية من أحدث الروايات والكتب الملهمة، لترافقك في كل
+            لحظة.
+          </p>
+          <a class="primary-button" href="#books"
+            >تصفح المكتبة <i class="fa-solid fa-arrow-left"></i
+          ></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="glow"></div>
+          <div class="book-stack">
+            <div class="book book-one"></div>
+            <div class="book book-two"></div>
+            <div class="book book-three"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" id="categories" aria-label="تصنيفات الكتب">
+        <a class="category-card" href="#books">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <span>روايات</span>
+        </a>
+        <a class="category-card" href="#books">
+          <i class="fa-solid fa-brain"></i>
+          <span>تنمية ذاتية</span>
+        </a>
+        <a class="category-card" href="#books">
+          <i class="fa-solid fa-landmark"></i>
+          <span>تاريخ وثقافة</span>
+        </a>
+        <a class="category-card" href="#books">
+          <i class="fa-solid fa-flask"></i>
+          <span>علوم ومعرفة</span>
+        </a>
+      </section>
+
+      <section class="products-section" id="books">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">مختاراتنا</span>
+            <h2>الأكثر رواجاً هذا الأسبوع</h2>
+          </div>
+          <a href="#">عرض الكل <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="container">
+          <article class="book-card">
+            <div class="image-wrap">
+              <span class="badge">الأكثر مبيعاً</span>
+              <img
+                src="./assets/images/book-C.webp"
+                alt="غلاف كتاب ضلال الذاكرة "
+              />
+              <button
+                class="favorite"
+                type="button"
+                aria-label="إضافة إلى المفضلة"
+              >
+                <i class="fa-solid fa-heart"></i>
+              </button>
+            </div>
+            <div class="card-content">
+              <span class="category">تنمية ذاتية</span>
+              <h3>ضلال الذاكرة</h3>
+              <div class="rating" aria-label="تقييم 4.9 من 5">
+                <i class="fa-solid fa-star"></i> 4.9 <span>(128)</span>
+              </div>
+              <div class="card-footer">
+                <span class="price">$49.99</span
+                ><button class="buy-btn" type="button">أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="image-wrap">
+              <span class="badge new">جديد</span>
+              <img
+                src="./assets/images/book-S.webp"
+                alt="غلاف كتاب حكمة ذهبية"
+              />
+              <button
+                class="favorite"
+                type="button"
+                aria-label="إضافة إلى المفضلة"
+              >
+                <i class="fa-solid fa-heart"></i>
+              </button>
+            </div>
+            <div class="card-content">
+              <span class="category">روايات</span>
+              <h3>الحكمة الذهبية</h3>
+              <div class="rating" aria-label="تقييم 4.8 من 5">
+                <i class="fa-solid fa-star"></i> 4.8 <span>(96)</span>
+              </div>
+              <div class="card-footer">
+                <span class="price">$35.00</span
+                ><button class="buy-btn" type="button">أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="image-wrap">
+              <img
+                src="./assets/images/book-X.webp"
+                alt="غلاف كتاب عالم المعرفة"
+              />
+              <button
+                class="favorite"
+                type="button"
+                aria-label="إضافة إلى المفضلة"
+              >
+                <i class="fa-solid fa-heart"></i>
+              </button>
+            </div>
+            <div class="card-content">
+              <span class="category">تاريخ وثقافة</span>
+              <h3>عالم المعرفة</h3>
+              <div class="rating" aria-label="تقييم 4.7 من 5">
+                <i class="fa-solid fa-star"></i> 4.7 <span>(84)</span>
+              </div>
+              <div class="card-footer">
+                <span class="price">$55.00</span
+                ><button class="buy-btn" type="button">أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="image-wrap">
+              <span class="badge sale">خصم 20%</span>
+              <img
+                src="./assets/images/book-L.webp"
+                alt="غلاف كتاب أسرار الحروف"
+              />
+              <button
+                class="favorite"
+                type="button"
+                aria-label="إضافة إلى المفضلة"
+              >
+                <i class="fa-solid fa-heart"></i>
+              </button>
+            </div>
+            <div class="card-content">
+              <span class="category">غموض</span>
+              <h3>أسرار الحروف</h3>
+              <div class="rating" aria-label="تقييم 4.9 من 5">
+                <i class="fa-solid fa-star"></i> 4.9 <span>(211)</span>
+              </div>
+              <div class="card-footer">
+                <span class="price">$28.00</span
+                ><button class="buy-btn" type="button">أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="image-wrap">
+              <img
+                src="./assets/images/book-F.webp"
+                alt="غلاف كتاب عادات النجاح"
+              />
+              <button
+                class="favorite"
+                type="button"
+                aria-label="إضافة إلى المفضلة"
+              >
+                <i class="fa-solid fa-heart"></i>
+              </button>
+            </div>
+            <div class="card-content">
+              <span class="category">تنمية ذاتية</span>
+              <h3>عادات النجاح</h3>
+              <div class="rating" aria-label="تقييم 4.6 من 5">
+                <i class="fa-solid fa-star"></i> 4.6 <span>(72)</span>
+              </div>
+              <div class="card-footer">
+                <span class="price">$32.50</span
+                ><button class="buy-btn" type="button">أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="image-wrap">
+              <span class="badge new">جديد</span>
+              <img
+                src="./assets/images/book-A.webp"
+                alt="غلاف كتاب عالم الخيال"
+              />
+              <button
+                class="favorite"
+                type="button"
+                aria-label="إضافة إلى المفضلة"
+              >
+                <i class="fa-solid fa-heart"></i>
+              </button>
+            </div>
+            <div class="card-content">
+              <span class="category">روايات</span>
+              <h3>عالم الخيال</h3>
+              <div class="rating" aria-label="تقييم 4.8 من 5">
+                <i class="fa-solid fa-star"></i> 4.8 <span>(103)</span>
+              </div>
+              <div class="card-footer">
+                <span class="price">$42.00</span
+                ><button class="buy-btn" type="button">أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <nav class="pagination" aria-label="صفحات المنتجات">
+          <button
+            type="button"
+            class="page-link active"
+            aria-label="الصفحة 1"
+            aria-current="page"
+          >
+            1
+          </button>
+          <button type="button" class="page-link" aria-label="الصفحة 2">
+            2
+          </button>
+          <button type="button" class="page-link" aria-label="الصفحة 3">
+            3
+          </button>
+        </nav>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-copy">
+          <span class="eyebrow">نحن هنا لمساعدتك</span>
+          <h2>هل تبحث عن كتاب معين؟</h2>
+          <p>أرسل لنا طلبك وسيساعدك فريقنا في العثور على النسخة المناسبة.</p>
+        </div>
+        <form>
+          <input type="text" placeholder="الاسم الكامل" required />
+          <input type="email" placeholder="البريد الإلكتروني" required />
+          <textarea rows="4" placeholder="كيف يمكننا مساعدتك؟"></textarea>
+          <button type="submit" class="send-btn">
+            إرسال الرسالة <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#"
+        ><i class="fa-solid fa-book-open"></i><span>دار الأفق للكتب</span></a
+      >
+      <p>© 2026 جميع الحقوق محفوظة</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"
+          ><i class="fa-brands fa-instagram"></i></a
+        ><a href="#" aria-label="Facebook"
+          ><i class="fa-brands fa-facebook-f"></i
+        ></a>
+      </div>
+    </footer>
+
+    <script>
+      let cartCount = 0;
+      document.querySelectorAll(".buy-btn").forEach((button) => {
+        button.addEventListener("click", () => {
+          cartCount++;
+          document.querySelector(".cart-count").textContent = cartCount;
+          button.textContent = "تمت الإضافة ✓";
+          button.disabled = true;
+        });
+      });
+      document.querySelectorAll(".favorite").forEach((button) => {
+        button.addEventListener("click", () => {
+          button.classList.toggle("selected");
+        });
+      });
+      document.querySelectorAll(".page-link").forEach((button) => {
+        button.addEventListener("click", () => {
+          document.querySelectorAll(".page-link").forEach((page) => {
+            page.classList.remove("active");
+            page.removeAttribute("aria-current");
+          });
+          button.classList.add("active");
+          button.setAttribute("aria-current", "page");
+        });
+      });
+      document
+        .querySelector(".contact-section form")
+        .addEventListener("submit", (event) => {
+          event.preventDefault();
+          const button = event.currentTarget.querySelector(".send-btn");
+          button.innerHTML = "تم إرسال رسالتك ✓";
+          event.currentTarget.reset();
+        });
+    </script>
+  </body>
+</html>
